@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-01-05T00:00:00Z",
+  "findingsCount": 2,
+  "findings": [
+    {
+      "instanceId": "i-0123456789abcdef0",
+      "instanceType": "t3.micro",
+      "state": "running",
+      "avgCpu": 3.42,
+      "threshold": 10,
+      "recommendation": "Underutilized \u2013 consider downsizing, scheduling, or stopping"
+    },
+    {
+      "instanceId": "i-0fedcba9876543210",
+      "instanceType": "t3.small",
+      "state": "running",
+      "avgCpu": 22.18,
+      "threshold": 10,
+      "recommendation": "Utilization within acceptable range"
+    }
+  ]
+}
